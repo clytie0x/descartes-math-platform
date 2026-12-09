@@ -32,7 +32,7 @@ assert.equal(redirects[1]!.props.secondary, `${base}hyperbola/`);
 let cases = 0;
 for (const route of redirects) {
   const { primary, secondary, fragments } = route.props;
-  const origin = "https://math.teerapat.codes";
+  const origin = "https://math.teerapat.org";
   function redirect(hash: string, query = ""): string {
     let result = "";
     vm.runInNewContext(script, {

@@ -112,5 +112,5 @@ acceptance remain unverified.
 
 Release gate: the content commit must complete the
 [GitHub Pages workflow](https://github.com/clytie0x/descartes-math-platform/actions/workflows/pages.yml)
-and the corrected text must be observed at [the public HTTPS site](https://math.teerapat.codes/).
+and the corrected text must be observed at [the public HTTPS site](https://math.teerapat.org/).
 Local checks alone do not establish publication.

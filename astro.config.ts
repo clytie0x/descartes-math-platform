@@ -7,7 +7,7 @@ import { rehypeKatexStrict, rehypeWrapTables } from "./src/lib/math.ts";
 // DC_OUT กับ DC_CACHE ให้หลายคนสร้างเว็บพร้อมกันในโฟลเดอร์เดียวได้โดยไม่ทับกัน
 // DC_ONLY=<slug> สร้างแค่หน้าแรกกับบทนั้นบทเดียว ใช้ตอนเขียนบทใหม่
 export default defineConfig({
-  site: "https://math.teerapat.codes",
+  site: "https://math.teerapat.org",
   outDir: process.env.DC_OUT ?? "./dist",
   cacheDir: process.env.DC_CACHE ?? "./node_modules/.astro",
   trailingSlash: "always",
